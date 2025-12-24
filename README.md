@@ -35,18 +35,12 @@ The tool extracts the following property details:
 - pip (Python package manager)
 
 ### Setup
-
-1. **Clone or download this repository**:
-   ```bash
-   cd "e:\zFreelanceWork\2025-12-24 - UNIT Extractor from URL"
-   ```
-
-2. **Create a virtual environment** (recommended):
+1. **Create a virtual environment** (recommended):
    ```bash
    python -m venv venv
    ```
 
-3. **Activate the virtual environment**:
+2. **Activate the virtual environment**:
    - Windows:
      ```bash
      venv\Scripts\activate
@@ -56,7 +50,7 @@ The tool extracts the following property details:
      source venv/bin/activate
      ```
 
-4. **Install required dependencies**:
+3. **Install required dependencies**:
    ```bash
    pip install -r requirements.txt
    ```
