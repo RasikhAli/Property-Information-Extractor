@@ -1,0 +1,6 @@
+﻿requests
+beautifulsoup4
+lxml
+selenium
+undetected-chromedriver
+python-dotenv
